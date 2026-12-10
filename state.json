@@ -120,7 +120,7 @@
     "url": "https://zacatrus.es/catalogsearch/result/?q=one+piece"
   },
   "_meta": {
-    "last_status_report": "2026-12-10T04:18:26+00:00"
+    "last_status_report": "2026-12-10T19:55:20+00:00"
   },
   "_outbox": {
     "0b59aa2c7b797f5913f3546ed9e74bd9": {
@@ -241,11 +241,12 @@
       "source": "status_report"
     },
     "35b6f636d3a6c776c7d29c8438d568de": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-10T19:55:17+00:00",
       "kind": "report",
+      "last_attempt_at": "2026-12-10T19:55:20+00:00",
       "message": "📦 ONE PIECE · RESUMEN DE STOCK\n\n🟢 ENTRA AHORA — STOCK VERIFICADO\n🟢 EB-05 · Kaburi · 185,00 €\n\nEB-05:\n🔎 Sin ficha encontrada: Saruman Games, Mathom, Zacatrus, Paper Dealer\n⚪ No verificable: Herofreaks, Garhis, Gameria, Ingenio BCN, Metropolis Center\n\nOP-18:\n🔴 Agotado: Kaburi\n🔎 Sin ficha encontrada: Saruman Games, Mathom, Zacatrus\n⚪ No verificable: Herofreaks, Gameria, Ingenio BCN, Paper Dealer, Metropolis Center\n\n👉 Solo 🟢 indica compra habilitada. ⚪ no significa agotado.",
-      "sent_at": null,
+      "sent_at": "2026-12-10T19:55:20+00:00",
       "source": "status_report"
     },
     "39493cc388533fef047db0f4cc6b8eaf": {
