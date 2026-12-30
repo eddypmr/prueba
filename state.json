@@ -393,6 +393,14 @@
       "sent_at": "2026-11-03T13:03:03+00:00",
       "source": "status_report"
     },
+    "4ef0e2312170552360b7441b844a3e75": {
+      "attempts": 0,
+      "created_at": "2026-12-30T09:31:42+00:00",
+      "kind": "report",
+      "message": "📦 ONE PIECE · RESUMEN DE STOCK\n\n🟢 ENTRA AHORA — STOCK VERIFICADO\n🟢 EB-05 · Kaburi · 185,00 €\n\nEB-05:\n🔎 Sin ficha encontrada: Saruman Games, Zacatrus, Paper Dealer\n⚪ No verificable: Herofreaks, Garhis, Gameria, Ingenio BCN, Mathom, Metropolis Center\n\nOP-18:\n🔴 Agotado: Kaburi\n🔎 Sin ficha encontrada: Saruman Games, Zacatrus\n⚪ No verificable: Herofreaks, Gameria, Ingenio BCN, Mathom, Paper Dealer, Metropolis Center\n\n👉 Solo 🟢 indica compra habilitada. ⚪ no significa agotado.",
+      "sent_at": null,
+      "source": "status_report"
+    },
     "4f58c5f1e692e71a85281c4391c6b215": {
       "attempts": 1,
       "created_at": "2026-11-05T13:35:58+00:00",
